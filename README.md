@@ -34,10 +34,6 @@ Safety
 •	The device does not measure UV and cannot tell you how long it is safe to stay in the sun.
 Licence
 This device may be reproduced for educational, research and other non-commercial purposes. Commercial use requires written permission from the authors.
-•	Hardware: Licensed under the TAPR Noncommercial Hardware License v1.0 (www.tapr.org/NCL)
-•	Firmware and HTML page: PolyForm Noncommercial License 1.0.0
-•	Photos, videos and data: CC BY-NC-SA 4.0
-See LICENSE.md for details.
 Authors and contact
 Elena Tolstosheeva and Teodora Nenkova, Bulgaria
 tolstosheeva.elena@gmail.com
